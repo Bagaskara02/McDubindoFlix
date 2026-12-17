@@ -1,17 +1,17 @@
 {
   "title": "DubbindoFlix API - Film & Series Dubbing Indonesia",
   "description": "API Film Box Office, Series Netflix, Disney+, dan Film Populer Dubbing Bahasa Indonesia (Non-India, Non-Anime)",
-  "updated_at": "2026-12-17T05:14:40.972587",
+  "updated_at": "2026-12-17T17:48:02.748094",
   "stats": {
-    "total_content": 3677,
-    "total_movies": 1758,
-    "total_series": 1564,
-    "total_popular": 2301,
+    "total_content": 3680,
+    "total_movies": 1760,
+    "total_series": 1565,
+    "total_popular": 2302,
     "total_boxoffice": 606,
     "total_netflix": 411,
-    "total_disney": 329,
+    "total_disney": 330,
     "total_trending": 25,
-    "total_stream_sources": 9322
+    "total_stream_sources": 9331
   },
   "platforms_available": [
     "Box Office",
